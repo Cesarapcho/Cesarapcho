@@ -24,7 +24,7 @@ Con datos históricos del MINSA, exploramos tendencias de neumonía infantil con
 
 <p><a href="https://github.com/Cesarapcho/Machine_Learning/tree/main/Challenge_1"><img src="./assets/suero.svg" width="100%" alt="Abastecimiento de suero: algoritmos de búsqueda y simulación. Ver repositorio."></a></p>
 
-En una simulación de abastecimiento comparamos **búsqueda exhaustiva, A* y Hill Climbing**. También he trabajado con **colas de prioridad** y otras estructuras de datos. [Ver demo](https://cesarapcho.github.io/Machine_Learning/Challenge_1/web/).
+En una simulación de abastecimiento comparamos **búsqueda exhaustiva**, **`A*`** y **Hill Climbing**. También he trabajado con **colas de prioridad** y otras estructuras de datos. [Ver demo](https://cesarapcho.github.io/Machine_Learning/Challenge_1/web/).
 
 ### 03 · Organizar un sistema
 
