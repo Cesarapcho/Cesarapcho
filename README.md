@@ -6,7 +6,7 @@
 
 Soy **César Apcho**, estudiante de Ingeniería Informática en la UPCH. Me gusta tomar algo que todavía no entiendo, probarlo en pequeño y explicar con palabras simples qué aprendí. Hoy estoy explorando **IA, redes neuronales y ciencia de datos**, y busco prácticas donde pueda seguir aprendiendo y aportar al equipo.
 
-[**Ver portafolio ↗**](https://cesarapcho.github.io/) · [**CV en español ↗**](https://cesarapcho.github.io/?lang=es&view=cv) · [CV in English ↗](https://cesarapcho.github.io/?lang=en&view=cv)
+[**Ver portafolio**](https://cesarapcho.github.io/) · [**CV en español**](https://cesarapcho.github.io/?lang=es&view=cv) · [CV in English](https://cesarapcho.github.io/?lang=en&view=cv)
 
 ## Bitácora de proyectos
 
