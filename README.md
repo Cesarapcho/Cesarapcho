@@ -1,37 +1,39 @@
 <p align="center">
-  <img src="./assets/orbita.svg" width="100%" alt="César Apcho. Bitácora de aprendizaje sobre IA, redes neuronales y ciencia de datos.">
+  <img src="./assets/orbita.svg" width="100%" alt="César Apcho, Ingeniería Informática en la UPCH. Portada animada de IA, redes neuronales y ciencia de datos.">
 </p>
 
 # Aprender lo nuevo sin miedo
 
-Soy **César Apcho**, estudiante de Ingeniería Informática en la UPCH. Me gusta probar en pequeño lo que todavía no entiendo y explicar en palabras simples lo que aprendí. Hoy exploro **IA, redes neuronales y ciencia de datos**, y busco prácticas donde pueda seguir aprendiendo y aportar al equipo.
+Soy **César Apcho**, estudiante de Ingeniería Informática en la UPCH. Me gusta entender cómo se conecta lo que aprendo en clase con problemas reales: desde leer una señal hasta comparar algoritmos o explicar qué cuentan los datos. Busco prácticas para seguir aprendiendo y aportar en equipo.
 
-[**Ver mi portafolio**](https://cesarapcho.github.io/) · [**CV en español**](https://cesarapcho.github.io/?lang=es&view=cv) · [CV in English](https://cesarapcho.github.io/?lang=en&view=cv)
+[**Descargar CV en español (PDF)**](https://cesarapcho.github.io/cv-cesar-apcho-es.pdf) · [English CV (PDF)](https://cesarapcho.github.io/cv-cesar-apcho-en.pdf) · [**Ver portafolio**](https://cesarapcho.github.io/)
 
-## Bitácora de proyectos
+## Mapa de exploración
 
-Tres maneras de aplicar lo que aprendo en Ingeniería Informática: leer señales, comparar algoritmos y recoger datos del mundo real.
+<p><img src="./assets/cv-mapa.svg" width="100%" alt="Mapa de habilidades: datos, algoritmos, sistemas y sensores."></p>
 
-<a href="https://github.com/Cesarapcho/PI_Equipo_03">
-  <img src="./assets/ligura.svg" width="100%" alt="LIGURA: Sistemas embebidos · Procesamiento de señales. Ver repositorio.">
-</a>
+[Datos](#01--leer-datos) · [Algoritmos](#02--elegir-una-ruta) · [Sistemas](#03--organizar-un-sistema) · [Sensores](#04--medir-el-mundo-real)
 
-Construimos un prototipo que analiza el peso y la respuesta al sonido de una granadilla sin abrirla. Coordiné el equipo y trabajé en la electrónica con ESP32.
+### 01 · Leer datos
 
-<a href="https://github.com/Cesarapcho/Machine_Learning/tree/main/Challenge_1">
-  <img src="./assets/suero.svg" width="100%" alt="Abastecimiento de suero: Algoritmos de búsqueda · Simulación. Ver repositorio.">
-</a>
+<p><a href="https://github.com/Cesarapcho/Machine_Learning/tree/main/Challenge_2"><img src="./assets/cv-neumonia.svg" width="100%" alt="Neumonía infantil en el Perú: datos y regresión. Ver repositorio."></a></p>
 
-Simulamos cómo repartir un inventario limitado según la demanda. Usamos Python para comparar búsqueda exhaustiva, A* y Hill Climbing.
+Con datos históricos del MINSA, exploramos tendencias de neumonía infantil con **Python, NumPy y scikit-learn**. En mi formación también trabajo con **SQL, PostgreSQL y MySQL** para organizar y consultar datos. [Ver demo](https://cesarapcho.github.io/Machine_Learning/Challenge_2/web/).
 
-<a href="https://github.com/Cesarapcho/Grupo_9_Fundamentos_de_Disenio">
-  <img src="./assets/aire.svg" width="100%" alt="Monitoreo del aire: Programación · Sensores y adquisición de datos. Ver repositorio.">
-</a>
+### 02 · Elegir una ruta
 
-Construimos un prototipo para recoger datos del ambiente. Mi aporte combinó programación y electrónica para obtener lecturas de los sensores.
+<p><a href="https://github.com/Cesarapcho/Machine_Learning/tree/main/Challenge_1"><img src="./assets/suero.svg" width="100%" alt="Abastecimiento de suero: algoritmos de búsqueda y simulación. Ver repositorio."></a></p>
 
-## Lo que uso para construir
+En una simulación de abastecimiento comparamos **búsqueda exhaustiva, A* y Hill Climbing**. También he trabajado con **colas de prioridad** y otras estructuras de datos. [Ver demo](https://cesarapcho.github.io/Machine_Learning/Challenge_1/web/).
 
-<img src="./assets/instrumentos.svg" width="100%" alt="Caja de herramientas: Python, SQL, Git, C++ y ESP32.">
+### 03 · Organizar un sistema
 
-**Python y SQL** para explorar datos, **Git** para trabajar en equipo, y **C++ y ESP32** para prototipos con sensores.
+<p><a href="https://github.com/Cesarapcho/Trabajo-Final-Sistemas-Operativos"><img src="./assets/cv-cpu.svg" width="100%" alt="Planificación de CPU: sistemas operativos y simulación. Ver repositorio."></a></p>
+
+En un proyecto de **Sistemas Operativos** comparamos cómo la CPU decide qué tarea atiende primero. Usamos diagramas de Gantt para mostrar lo que cambia al elegir una u otra estrategia. Mi formación incluye **Linux** y fundamentos de redes.
+
+### 04 · Medir el mundo real
+
+<p><a href="https://github.com/Cesarapcho/PI_Equipo_03"><img src="./assets/ligura.svg" width="100%" alt="LIGURA: sistemas embebidos y procesamiento de señales. Ver repositorio."></a></p>
+
+En **LIGURA** coordiné el equipo y trabajé en electrónica con **ESP32-S3**, combinando peso y sonido para estudiar una fruta sin abrirla. En [Monitoreo de calidad del aire](https://github.com/Cesarapcho/Grupo_9_Fundamentos_de_Disenio) trabajé en programación y electrónica para registrar datos del entorno.

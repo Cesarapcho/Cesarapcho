@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="204" viewBox="0 0 1000 204" role="img" aria-labelledby="title desc">
+<title id="title">Planificación de CPU</title><desc id="desc">Diagrama de Gantt estilizado con tres filas de tareas que se ejecutan por turnos.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#080e22"/><stop offset=".48" stop-color="#131a34"/><stop offset="1" stop-color="#211936"/></linearGradient><radialGradient id="glow"><stop stop-color="#264d77" stop-opacity=".92"/><stop offset="1" stop-color="#264d77" stop-opacity="0"/></radialGradient></defs>
+<style>.pulse{opacity:0}@media(prefers-reduced-motion:no-preference){.pulse{stroke-dasharray:38 1040;animation:flight 4.1s ease-in-out .45s 2 both}}@keyframes flight{0%{opacity:0;stroke-dashoffset:40}18%,72%{opacity:1}95%,100%{opacity:0;stroke-dashoffset:-705}}</style>
+<rect x="1" y="1" width="998" height="202" rx="16" fill="url(#bg)" stroke="#394467"/>
+<ellipse cx="771" cy="104" rx="224" ry="100" fill="url(#glow)"/>
+<path d="M28 32V19H41M972 32V19H959M28 173V186H41M972 173V186H959M559 45V158" fill="none" stroke="#84e7d0" opacity=".35"/>
+<circle cx="53" cy="48" r="3.5" fill="#84e7d0"/>
+<text x="66" y="53" fill="#84e7d0" font-family="monospace" font-size="15" letter-spacing="2.1">PROYECTO / SISTEMAS</text>
+<text x="47" y="112" fill="#f3f3ff" font-family="system-ui,Segoe UI,sans-serif" font-size="44" font-weight="720" letter-spacing="-1.6">Planificación de CPU</text>
+<text x="50" y="150" fill="#d0ddff" font-family="system-ui,Segoe UI,sans-serif" font-size="22">Sistemas operativos · Simulación</text>
+<path d="M620 45V155H936M620 79H936M620 116H936M670 45V156M730 45V156M790 45V156M850 45V156M910 45V156" fill="none" stroke="#8ab9e6" opacity=".3"/><g opacity=".85"><rect x="625" y="53" width="83" height="17" rx="4" fill="#5dc5bc"/><rect x="728" y="53" width="54" height="17" rx="4" fill="#a59aea"/><rect x="799" y="53" width="99" height="17" rx="4" fill="#649ada"/><rect x="648" y="91" width="71" height="17" rx="4" fill="#649ada"/><rect x="749" y="91" width="76" height="17" rx="4" fill="#5dc5bc"/><rect x="853" y="91" width="80" height="17" rx="4" fill="#a59aea"/><rect x="689" y="129" width="78" height="17" rx="4" fill="#a59aea"/><rect x="793" y="129" width="56" height="17" rx="4" fill="#649ada"/><rect x="875" y="129" width="53" height="17" rx="4" fill="#5dc5bc"/></g>
+<path d="M624 175H931" fill="none" stroke="#84e7d0" stroke-opacity=".66" stroke-width="2" stroke-linecap="round"/>
+<path class="pulse" d="M624 175H931" fill="none" stroke="#f5feff" stroke-width="4" stroke-linecap="round"/>
+</svg>

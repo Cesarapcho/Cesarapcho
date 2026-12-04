@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="204" viewBox="0 0 1000 204" role="img" aria-labelledby="title desc">
+<title id="title">Neumonía infantil en el Perú</title><desc id="desc">Gráfico estilizado e ilustrativo para representar el análisis de tendencias. No muestra datos reales.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#080e22"/><stop offset=".48" stop-color="#131a34"/><stop offset="1" stop-color="#211936"/></linearGradient><radialGradient id="glow"><stop stop-color="#344990" stop-opacity=".92"/><stop offset="1" stop-color="#344990" stop-opacity="0"/></radialGradient></defs>
+<style>.pulse{opacity:0}@media(prefers-reduced-motion:no-preference){.pulse{stroke-dasharray:38 1040;animation:flight 4.1s ease-in-out .45s 2 both}}@keyframes flight{0%{opacity:0;stroke-dashoffset:40}18%,72%{opacity:1}95%,100%{opacity:0;stroke-dashoffset:-705}}</style>
+<rect x="1" y="1" width="998" height="202" rx="16" fill="url(#bg)" stroke="#394467"/>
+<ellipse cx="771" cy="104" rx="224" ry="100" fill="url(#glow)"/>
+<path d="M28 32V19H41M972 32V19H959M28 173V186H41M972 173V186H959M559 45V158" fill="none" stroke="#9ddcff" opacity=".35"/>
+<circle cx="53" cy="48" r="3.5" fill="#9ddcff"/>
+<text x="66" y="53" fill="#9ddcff" font-family="monospace" font-size="15" letter-spacing="2.1">PROYECTO / CIENCIA DE DATOS</text>
+<text x="47" y="112" fill="#f3f3ff" font-family="system-ui,Segoe UI,sans-serif" font-size="40" font-weight="720" letter-spacing="-1.6">Neumonía infantil en el Perú</text>
+<text x="50" y="150" fill="#d0ddff" font-family="system-ui,Segoe UI,sans-serif" font-size="22">Datos históricos · Regresión lineal</text>
+<path d="M612 40V162H944M612 72H933M612 103H933M612 134H933M666 40V162M723 40V162M780 40V162M837 40V162M894 40V162" fill="none" stroke="#8ab9e6" opacity=".25"/><path d="M624 145L929 62" stroke="#c3a5ff" stroke-dasharray="5 8" stroke-width="1.5" opacity=".75"/><g fill="#aee7ff"><circle cx="626" cy="144" r="4"/><circle cx="661" cy="119" r="2.9"/><circle cx="698" cy="131" r="2.9"/><circle cx="735" cy="92" r="4"/><circle cx="772" cy="112" r="2.9"/><circle cx="806" cy="81" r="2.9"/><circle cx="842" cy="98" r="4"/><circle cx="878" cy="66" r="2.9"/><circle cx="930" cy="59" r="2.9"/></g>
+<path d="M626 144L661 119L698 131L735 92L772 112L806 81L842 98L878 66L930 59" fill="none" stroke="#9ddcff" stroke-opacity=".66" stroke-width="2" stroke-linecap="round"/>
+<path class="pulse" d="M626 144L661 119L698 131L735 92L772 112L806 81L842 98L878 66L930 59" fill="none" stroke="#f5feff" stroke-width="4" stroke-linecap="round"/>
+</svg>
